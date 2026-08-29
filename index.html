@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Hutangku</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#6D6BFF">
+    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/5825/5825312.png">
+    <style>
+        body, html { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #dfe4ff; }
+        iframe { border: none; width: 100%; height: 100%; }
+    </style>
+</head>
+<body>
+    <!-- MASUKKAN URL APPS SCRIPT ANDA DI BAWAH INI -->
+    <iframe src="https://script.google.com/macros/s/AKfycbxz2VQoF9Y0pJQxg8wRutaefj584gFopbnP54rnOfy6q0mJSrcniJTooPzRk4VvRSBd/exec"></iframe>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js')
+            .then(() => console.log("Service Worker terdaftar!"))
+            .catch((err) => console.log("Service Worker gagal:", err));
+        }
+    </script>
+</body>
+</html>
