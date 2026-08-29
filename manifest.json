@@ -1,0 +1,15 @@
+{
+  "name": "Aplikasi Hutangku",
+  "short_name": "Hutangku",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#dfe4ff",
+  "theme_color": "#6D6BFF",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5825/5825312.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
